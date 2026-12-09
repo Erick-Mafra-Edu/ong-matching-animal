@@ -29,7 +29,7 @@
     "multer": "^2.2.0",
     "ong-matching-animal": "file:../..",
     "swagger-ui-express": "^5.0.1",
-    "ws": "^8.21.0",
+    "ws": "^8.23.1",
     "zod": "^4.4.3"
   },
   "devDependencies": {
